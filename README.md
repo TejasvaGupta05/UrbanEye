@@ -327,4 +327,5 @@ MIT
 
 ## Contributors
 
+- [Tejasva Gupta](https://github.com/TejasvaGupta05)
 - [Ayan Ahmed Khan](https://github.com/AyanAhmedKhan)
